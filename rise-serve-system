@@ -1,0 +1,3 @@
+npm create vite@latest rise-serve-system -- --template react
+cd rise-serve-system
+npm install
